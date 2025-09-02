@@ -1,7 +1,7 @@
 Welcome to the presto wiki!
 # Welcome to the pi UPS Monitoring Scripts Wiki!
 <div align="center">
-<img width="400" height="399" alt="image" src="https://www.google.com/url?sa=i&url=http%3A%2F%2Fwww.soluble.co.th%2F%3Fp%3Dproducts%2Fpisystem&psig=AOvVaw2wslBojnR5QhnQPVNiJgGQ&ust=1756896605912000&source=images&cd=vfe&opi=89978449&ved=0CBYQjRxqFwoTCNjPmIj0uY8DFQAAAAAdAAAAABAL" /></div>
+<img width="600" height="399" alt="image" src="https://images.unsplash.com/photo-1669023414180-4dcf35d943e1?q=80&w=2064&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" /></div>
 
 ### This wiki Provides some hints and tips to using presto
 
